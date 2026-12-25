@@ -21,7 +21,7 @@ jobs:
       matrix:
         api: [spring-api, express-api, laravel-api]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Nom du propriétaire en minuscules (exigé par GHCR)
         run: echo "OWNER=${GITHUB_REPOSITORY_OWNER,,}" >> "$GITHUB_ENV"
       - uses: docker/login-action@v3
