@@ -14,3 +14,6 @@
 Laravel 10 n'est plus maintenu. `block-insecure: false` dans `laravel-api/composer.json` permet de
 l'installer malgré d'éventuels avis de sécurité : acceptable pour un lab, pas pour la production.
 Après un premier `composer install`, versionnez `composer.lock`.
+<img width="865" height="279" alt="image" src="https://github.com/user-attachments/assets/4362be16-3e92-4e08-bf82-f3c5c776dbe1" />
+
+<img width="595" height="346" alt="image" src="https://github.com/user-attachments/assets/e31086ed-4563-4c70-b305-00db59e9fd96" />
